@@ -5,7 +5,7 @@
 
 NASA's Astronomy Picture of the Day (with a date picker) and a live 7-day table of near-Earth asteroids, sorted by how close they come. Built to demonstrate quota literacy: rate-limit headers in the UI, one backoff retry, and a cached fallback so the page degrades instead of dying.
 
-**Live demo:** _TBD — deploy pending owner decision (GitHub Pages or Vercel static)._
+**Live demo:** [abduiwahid.github.io/nasa-space-dashboard](https://abduiwahid.github.io/nasa-space-dashboard/)
 Run it locally: open `index.html` in a browser, or `python3 -m http.server` in this folder and visit `http://localhost:8000`.
 
 ## Setup — bring your own free key (optional)
